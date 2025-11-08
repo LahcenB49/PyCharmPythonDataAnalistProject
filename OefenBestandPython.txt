@@ -1,0 +1,8 @@
+Dit is een testbestand. Het bevat meerdere regels. Gebruik dit om te oefenen met lezen in Python.
+
+Nieuwe regel toegevoegd via Python
+Nieuwe regel toegevoegd via Python, geldig dat dit allemaal kan
+Nieuwe regel toegevoegd via Python, geweldig dat dit allemaal kan
+Nieuwe regel toegevoegd via Python
+Nog een regel aan het eind.
+Nog een regel aan het eind.
